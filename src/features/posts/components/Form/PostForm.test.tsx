@@ -2,7 +2,7 @@ import { mockPostFormData, renderPost, screen } from '@/tests/utils/post'
 
 import PostForm from './PostForm'
 
-jest.mock('./FormHeader/FormHeader', () => ({
+jest.mock('./Header/FormHeader', () => ({
   __esModule: true,
   default: () => <div>Header</div>,
 }))
@@ -12,12 +12,12 @@ jest.mock('./ImageUpload/ImageUpload', () => ({
   default: () => <div>ImageUpload</div>,
 }))
 
-jest.mock('./TravelInfo/TravelInfo', () => ({
+jest.mock('./Info/TravelInfo', () => ({
   __esModule: true,
   default: () => <div>Info</div>,
 }))
 
-jest.mock('./FormDateRange/FormDateRange', () => ({
+jest.mock('./Date/FormDateRange', () => ({
   __esModule: true,
   default: () => <div>Date</div>,
 }))

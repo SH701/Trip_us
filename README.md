@@ -8,6 +8,10 @@
 
 <br></br>
 
+## 🎬 시연 영상 링크
+
+<a href="https://youtu.be/lNPxqNL8djA">Trip Us 시연 영상 Youtube 링크</a>
+
 ## 🛠️ Tech Stacks
 
 <table>
@@ -146,10 +150,6 @@ Role
 </table>
 
 <br></br>
-
-## 🎬 시연 영상 링크
-
-<a href="https://youtu.be/lNPxqNL8djA">Trip Us 시연 영상 Youtube 링크</a>
 
 <br></br>
 
