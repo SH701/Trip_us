@@ -1,7 +1,8 @@
 import { useInfiniteQuery } from '@tanstack/react-query'
 
-import { fetchPosts } from '@/features/posts/api'
 import { PostFilterParams } from '@/features/posts/types'
+
+import { fetchPosts } from '../api/posts.clients'
 
 export const useInfinitePosts = (filters: PostFilterParams) => {
   return useInfiniteQuery({

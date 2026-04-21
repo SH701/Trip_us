@@ -1,4 +1,4 @@
-import PostDetail from '@/features/posts/components/Detail'
+import PostDetail from '@/features/posts/components/Detail/PostDetail'
 
 export default async function PostDetailPage({
   params,

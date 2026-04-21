@@ -4,7 +4,7 @@ import * as m from 'motion/react-m'
 import { useState } from 'react'
 
 import { FADE_IN, SLIDE_UP } from '@/constants/animation'
-import FilterBar from '@/features/posts/components/FilterBar'
+import FilterBar from '@/features/posts/components/FilterBar/FilterBar'
 import { PostFilterParams } from '@/features/posts/types'
 import { GetBookmarkedPostsReq } from '@/types/member'
 
